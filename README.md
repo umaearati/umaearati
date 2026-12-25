@@ -59,10 +59,6 @@ A multi-agent system that researches a topic on the web and writes a structured 
 - Wrote and refined prompts, and connected LLMs to tools, APIs and MCP servers in multi-agent workflows
 - Developed backend services in Python and released updates to the cloud through CI/CD pipelines
 - Monitored live AI services and reviewed LLM traces to check performance and answer quality
-- Protected user data and AI services through PII redaction, prompt injection checks, access controls and audit logging
-- Cleaned and prepared data to improve the quality and reliability of AI outputs
-- Investigated and fixed bugs after integration to keep the system stable
-- Updated APIs as endpoints and integration requirements changed, working closely with the engineering team
 
 **Content Management Executive, SUAA E-Commerce Professionals LLP** | Dec 2016 - Nov 2021
 
