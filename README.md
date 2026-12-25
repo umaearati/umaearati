@@ -49,12 +49,9 @@ AI Security	PII redaction (Presidio), prompt injection checks, audit logging
 
 AI Engineer (Client: SecureKloud Technologies) | Aug 2025 - Sep 2026
 
-Designed, developed and deployed Generative AI applications, from first build through to production
-Built and improved RAG pipelines, from preparing and indexing documents to refining search results
-Wrote and refined prompts, and connected LLMs to tools, APIs and MCP servers in multi-agent workflows
-Developed backend services in Python and released updates to the cloud through CI/CD pipelines
-Monitored live AI services and reviewed LLM traces to check performance and answer quality
-Protected user data and AI services through PII redaction, prompt injection checks, access controls and audit logging
+Delivered a research report automation system through an API running on the company's backend
+Cleaned and prepared data to improve the quality of AI outputs
+Fixed bugs and updated APIs as integration requirements changed
 
 Content Management Executive, SUAA E-Commerce Professionals LLP | Dec 2016 - Nov 2021
 
